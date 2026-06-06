@@ -1,0 +1,6 @@
+{
+  "name": "CINEMAXX",
+  "description": "Global premium digital cinema chain platform offering advanced film discovery, real-time ticket booking, digital wallet, and concessions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
